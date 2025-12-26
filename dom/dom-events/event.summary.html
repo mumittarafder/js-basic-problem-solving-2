@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Dom Summary</title>
+</head>
+<body>
+    <h1>Final DOM event handlers</h1>
+
+    <h3 id="handler-text">default text</h3>
+    <p id="p-text">input default text</p>
+    <input id="input-field" type="text">
+    <button id="btn-update">update</button>
+
+    <br>
+    <br>
+    <button onclick="handleOnClick()">Handle event by add onclick function</button>
+
+
+    <br>
+    <br>
+    
+    <!-- opton 2 -->
+     <h4 id="event-text"> default text event listener</h4>
+    <button id="event-listener"> Handle event by addeventlistener</button>
+
+    <script>
+        
+        function handleOnClick(){
+            const handlerText = document.getElementById('handler-text');
+            handlerText.innerText = 'Text has been changed';
+        }
+
+        // option 2
+
+        document.getElementById('event-listener').addEventListener('click', function(){
+            const eventListener = document.getElementById('event-text');
+            eventListener.innerText = 'Text changed by addEventListener';
+        })
+
+
+        // opton 2 RECAP
+
+        document.getElementById('btn-update').addEventListener('click', function(){
+            const inputField = document.getElementById('input-field');
+            const inputText = inputField.value;
+            const pText = document.getElementById('p-text');
+
+            pText.innerText = inputText;
+            inputField.value = ' ';
+            // inputText.value = ' ';
+         
+
+        })
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comment box  </title>
+
+    <style>
+        html, body {
+            /* margin: 10;
+            padding: 10; */
+            overflow-x: hidden;
+        }
+        #comment-box.value {
+            width: 100%;
+            resize: none; /* optional: disable manual resize */
+            white-space: pre-wrap;  /* Allows line breaks */
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div id="comment-container">
+       
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsum modi doloribus quas, suscipit rem dolorum nisi tempora placeat optio vel sapiente. Laudantium excepturi dignissimos hic nostrum aspernatur iusto, quo ducimus.</p>
+       
+        <p>Doloribus neque maxime fugit vero autem iusto perspiciatis officiis, deleniti alias quod pariatur ratione obcaecati esse saepe, aut necessitatibus fuga iste exercitationem voluptate libero eos inventore. Dolorem, ullam omnis! Quisquam.</p>
+       
+        <p>Repellat aut perspiciatis unde corrupti natus ab nemo saepe libero. Excepturi numquam consectetur voluptate quis temporibus eum atque consequatur dolore reprehenderit magnam, voluptatem saepe nisi! Repudiandae accusantium debitis libero commodi.</p>
+   
+    </div>
+
+    <div>
+        <textarea name="" id="comment-box" cols="50" rows="5"></textarea>
+        <br>
+        <br>
+        <button id="comment-btn"> post </button>
+    </div>
+
+
+    <script>
+
+        // step one ---- add event listener to the post button 
+        document.getElementById('comment-btn').addEventListener('click', function(){
+            
+            // get the comment inside the textarea
+            const commentBox = document.getElementById('comment-box');
+            const newComment = commentBox.value;
+            // console.log(newComment);
+
+
+
+            // get the new comment inside the text area and 
+            // first get the main container under which the element will be created.
+            const commentContainer = document.getElementById('comment-container');
+          
+            // create the element
+            const p = document.createElement('p');
+            p.innerText = newComment;
+
+            // push the element to the  main div or container
+            commentContainer.appendChild(p);
+            // clear the textarea.
+            commentBox.value  = ' ';
+        })
+
+    </script>
+</body>
+</html>

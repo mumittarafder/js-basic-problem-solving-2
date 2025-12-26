@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payo Home</title>
+
+    <style>
+        .mockup-phone-display{
+            background-color: white;
+        }
+        .stat-value{
+            color:black;
+        }
+        .label {
+           
+            color: black;           
+        }
+       
+        .input {
+                &:where(input) {
+        color: black;
+    }
+    }
+
+    #t-text{
+        color:black;
+    }
+    </style>
+
+    
+    
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+   
+
+    <main class="flex justify-center">
+        <div class="mockup-phone" >
+            <div class="mockup-phone-camera"></div>
+            <div class="mockup-phone-display text-white grid place-content-center">
+                <!-- available balance -->
+
+                <div class="stats shadow">
+                    <div class="stat">
+                      <!-- <div class="stat-title">Total Page Views</div> -->
+                      <div id="current-amount" class="stat-value"> 89400</div>
+                      <div class="stat-desc">Available Balance</div>
+                      
+                    </div>
+                  </div>
+                  <div class="divider"></div>
+
+                  <div>
+                    <button id="addmoney" class="btn btn-lg">Add Money</button>
+                    <button id="cashout" class="btn btn-lg">Cashout</button>
+                    <button id="btn-transaction" class="btn btn-lg">Transaction history</button>
+                   
+                  </div>
+
+                  <div class="divider"></div>
+
+                  
+                  
+
+                  <!-- Add money form -->
+                  <div id="btn-added-money" class=" card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                    <div class="card-body">
+                      <fieldset class="fieldset">
+                        <label class="label">Amount</label>
+                        <input id="amount" type="text" class="input" placeholder="amount" />
+                        <label class="label">Pin</label>
+                        <input id="pincode" type="text" class="input" placeholder="pin" />
+                        <button id="btn-add-money" class="btn btn-neutral mt-4">Add Money</button>
+                      </fieldset>
+                    </div>
+                  </div>
+
+                  <!-- Add money end -->
+                 
+                 
+                  <!-- cash out -->
+                  <div id="btn-show-cash-out" class="hidden card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                    <div class="card-body">
+                      <fieldset class="fieldset">
+                        <label class="label">Amount</label>
+                        <input id="camount" type="text" class="input" placeholder="amount" />
+                        <label class="label">Pin</label>
+                        <input id="cpincode" type="text" class="input" placeholder="pin" />
+                        <button id="btn-cash-out" class="btn btn-neutral mt-4">Cash Out</button>
+                      </fieldset>
+                    </div>
+                  </div>
+
+                  <!-- cash out end -->
+
+                <div id="transaction-history">
+                    <h2 id="t-text" class="text 5x1 text-center"> history</h2>
+                    <p></p>
+                </div>
+
+
+            </div>
+        </div>
+
+
+      
+    </main>
+
+      <!-- Javascript code start here -->
+        
+      <script>
+           
+        // Add money js code goes here 
+        //    document.getElementById('btn-add-money')
+        //    .addEventListener('click', function(event){
+                
+        //         event.preventDefault;
+        //         const newAmount = document.getElementById('amount').value;
+        //         const newPin = document.getElementById('pincode').value;
+        //         const currentAmount = document.getElementById('current-amount').innerText;
+        //         const newBalance = parseFloat(currentAmount) + parseFloat(newAmount);
+
+                
+
+        //         if(newPin === '5'){
+        //             // console.log(newBalance);
+        //             document.getElementById('current-amount').innerText = newBalance;
+        //             document.getElementById('pincode').value = '';
+        //             document.getElementById('amount').value = ' ';
+
+                    
+        //             const p = document.createElement('p');
+        //             p.innerText = ` you new balance is ${newBalance} taka`;
+        //             document.getElementById('btn-transaction').appendChild(p);
+        //             console.log(p);
+
+                   
+
+        //         }
+        //         else{
+        //             alert('wrong pin! failed to add money');
+        //         }
+        //     });
+
+            // cash out js code goes here
+            // const cashOut = document.getElementById('btn-cash-out')
+            //         .addEventListener('click', function(event){
+            //             event.preventDefault;
+            //             const cnewAmount = document.getElementById('camount').value;
+            //             const cnewPin = document.getElementById('cpincode').value;
+            //             const currentAmount = document.getElementById('current-amount').innerText;
+            //             const newBalance = parseFloat(currentAmount) - parseFloat(cnewAmount);
+                       
+            //             if(cnewPin === '5'){
+            //             const cashBalance = parseFloat(currentAmount) - parseFloat(cnewAmount);
+            //             document.getElementById('current-amount').innerText = cashBalance;
+            //             document.getElementById('cpincode').value = '';
+            //             document.getElementById('camount').value = ' ';
+            //             }
+            //             else{
+            //                 alert('failed to cash out');
+            //             }
+            //         });
+
+                // Toggle button js code goes here 
+
+                // document.getElementById('cashout').addEventListener('click', function(){
+                //     console.log('cash clicked');
+                //     document.getElementById('btn-show-cash-out').classList.remove('hidden');
+                //     document.getElementById('btn-added-money').classList.add('hidden');
+                // })
+                // document.getElementById('addmoney').addEventListener('click', function(){
+                    
+                //     document.getElementById('btn-show-cash-out').classList.add('hidden');
+                //     document.getElementById('btn-added-money').classList.remove('hidden');
+                // })
+
+                function showSectionById(id){
+                    document.getElementById('btn-show-cash-out').classList.add('hidden');
+                    document.getElementById('btn-added-money').classList.add('hidden');
+                    document.getElementById('transaction-history').classList.add('hidden');
+
+                    document.getElementById(id).classList.remove('hidden');
+                }
+
+                
+
+
+        </script>
+        <script src="component.js"></script>
+</body>
+</html>

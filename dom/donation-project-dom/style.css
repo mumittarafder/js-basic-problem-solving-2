@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    background-color: #fafafa;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 15px;
+    position: sticky;
+    top: 0;
+  }
+  
+  .blog-btn {
+    background-color: #d4f5a3;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .site-title {
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+  }
+  
+  .balance {
+    font-size: 1.1rem;
+    color: #222;
+  }
+  
+  .container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  
+  .tab-buttons {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .tab-buttons button {
+    padding: 10px 24px;
+    margin: 0 10px;
+    border: 2px solid #ccc;
+    background-color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .tab-buttons .active {
+    background-color: #c1f266;
+    border-color: #c1f266;
+  }
+  
+  .card {
+    display: flex;
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  }
+  
+  .card img {
+    width: 300px;
+    height: auto;
+    object-fit: cover;
+  }
+  
+  .card-content {
+    padding: 1rem;
+    flex: 1;
+  }
+  
+  .card-content .amount {
+    font-weight: bold;
+    color: #f2a900;
+    margin-bottom: 8px;
+  }
+  
+  .card-content h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .card-content p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+    margin-bottom: 1rem;
+    color: #555;
+  }
+  
+  .card-content input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 0.8rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+  }
+  
+  .donate {
+    background-color: #c1f266;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+  }
+.hidden{
+    display: none;
+}  
+
+#history-section > p{
+  border: 2px solid #97b85a;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  padding: 10px;
+}

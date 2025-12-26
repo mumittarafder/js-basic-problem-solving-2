@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+    
+</head>
+<body>
+    <header>
+        <h1 style="color:rebeccapurple;" >Welcome to Dom.</h1>
+    </header>
+
+    <main id="main-container">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore facilis recusandae quod eveniet fuga alias illo dolorum, rem, voluptatum, quis deleniti autem. Illum soluta illo expedita fugiat libero nihil, impedit tempore et modi officiis asperiores?</p>
+
+        <h1 class="dombaba"> my awesome dom baba.</h1>
+       
+        <ul class = "example-names">
+            <li>jamal kodu</li>
+            <li>kamal</li>
+            <li>shamal</li>
+        </ul>
+        <ul id = "fruits-name">
+            <li>Apple</li>
+            <li>Orange</li>
+            <li>Lemon</li>
+        </ul>
+
+        <div id="container" class="few-class">
+            <h1  class="new-class first-class second-class"> awesome Fruits.</h1>
+            <ul>
+                <li>Naruto</li>
+                <li>Boruto</li>
+                <li>Sakura</li>
+            </ul> 
+        </div>  
+       
+        <h1> awesome baba.</h1>
+        <ul>
+            <li>Uzumaki clan</li>
+            <li>Sharingan</li>
+            <li>Madara Uchiha</li>
+        </ul>
+
+        <section id = "places-container">
+            <h1 id="places-title">Places I like to visit</h1>
+            <ul id="places-list">
+                <li class="important-places">Shundorban</li>
+                <li class="important-places">Bandorban</li>
+                <li class="important-places">Khagrachori</li>
+                <li class="important-places">Habiganj</li>
+            </ul>
+        </section>
+    </main>
+
+    <script>
+
+        // Get elements by Tag Name
+        const liCollection = document.getElementsByTagName('li');
+        // console.log(liCollection);
+
+        for(const li of liCollection){
+            // console.log(li);
+        }
+
+        // Get elements by ID
+        const shipuden = document.getElementById('fruits-name');
+        const shipudenText = document.createElement('h1');
+        shipudenText.innerText = 'Naruto Shipuden';
+        shipuden.append(shipudenText);
+        
+
+
+        //// Get elements by class Name
+        const allHeading = document.getElementsByClassName('important-places');
+        for(const h of allHeading){
+            // console.log(h.innerText);
+        }
+
+
+        // Query selector
+
+        const cssLi = document.querySelectorAll('#example-names li');
+        // console.log(cssLi);
+        
+        for(const li of cssLi){
+            console.log(li.innerText);
+        }
+        
+
+        // style elements by dom
+
+        // document.getElementById('fruits-name').style.backgroundColor = 'green'
+
+    </script>
+
+<script src="/basic-dom.js"></script>
+<script src="/styleInJs.js"></script>
+<script src = "append.js"></script>
+</body>
+</html>

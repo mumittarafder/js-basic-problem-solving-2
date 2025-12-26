@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog - DOM Questions</title>
+  <link rel="stylesheet" href="blog.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <button class="blog-btn">Blog</button>
+        <a href="" id="btn-home"><h1 class="site-title"><img class="btn-home" src="images/logo.png" alt=""> Donate Bangladesh</h1></a>
+        <div  class="balance"><span>💰</span> <span id="main-balance">5500</span> <span>BDT</span></div>
+      </header>
+
+  <main class="blog-container">
+    
+    <section class="qa-card">
+      <h2>1. What is the DOM?</h2>
+      <p>The DOM (Document Object Model) is a programming interface that allows JavaScript to interact with and modify HTML and CSS content dynamically. It represents the page as a tree of nodes.</p>
+    </section>
+
+    <section class="qa-card">
+      <h2>2. What is the difference between `innerText`, `textContent`, and `innerHTML`?</h2>
+      <p><strong>innerText:</strong> Returns visible text (ignores hidden content).<br>
+         <strong>textContent:</strong> Returns all text including hidden elements.<br>
+         <strong>innerHTML:</strong> Returns the HTML markup inside the element.
+      </p>
+    </section>
+
+    <section class="qa-card">
+      <h2>3. How do you select elements in the DOM?</h2>
+      <p>You can use methods like:<br>
+         - `document.getElementById('id')`<br>
+         - `document.querySelector('.class')`<br>
+         - `document.querySelectorAll('tag')`
+      </p>
+    </section>
+
+    <section class="qa-card">
+      <h2>4. What is event delegation in the DOM?</h2>
+      <p>Event delegation is a technique where you attach a single event listener to a parent element to handle events from its children using event bubbling.</p>
+    </section>
+
+    <section class="qa-card">
+      <h2>5. How do you create and append elements using JavaScript?</h2>
+      <p>You can use:<br>
+        - `document.createElement('div')`<br>
+        - `element.appendChild(newElement)`<br>
+        - `element.innerHTML += '<p>New Element</p>'`
+      </p>
+    </section>
+
+  </main>
+</body>
+</html>
